@@ -1,0 +1,7 @@
+{
+  "pythonpath": [
+    "${workspaceFolder}"
+  ],
+  "outputDir": "${workspaceFolder}/output",
+  "loglevel": "INFO"
+}

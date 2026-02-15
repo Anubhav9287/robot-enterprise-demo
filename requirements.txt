@@ -1,0 +1,5 @@
+robotframework>=6.1
+robotframework-seleniumlibrary>=6.2
+robotframework-browser>=18.0
+robotframework-requests>=0.9
+pyyaml>=6.0

@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "robocorp.robotcode",
+    "ms-playwright.playwright-test"
+  ]
+}

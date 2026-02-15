@@ -1,0 +1,14 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.linting.enabled": true,
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.python",
+    "editor.formatOnSave": true
+  },
+  "robotcode.pythonPath": "${workspaceFolder}/.venv/bin/python",
+  "robotcode.pythonEnvironment": "${workspaceFolder}/.venv",
+  "robotcode.workspaceConfig": {
+    "pythonpath": ["${workspaceFolder}"]
+  }
+}
